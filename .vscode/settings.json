@@ -1,0 +1,33 @@
+{
+    "cmake.cmakePath": "D:/yuntu/cmake-3.26.4-windows-x86_64/bin/cmake.exe",
+    "cmake.environment": {
+        "PATH": "D:\\yuntu\\cmake-3.26.4-windows-x86_64\\bin;D:\\yuntu\\gcc-arm-none-eabi-10.3-2021.10-win32\\gcc-arm-none-eabi-10.3-2021.10\\bin;D:\\yuntu\\ninja-win;${env:PATH}"
+    },
+    "terminal.integrated.env.windows": {
+        "PATH": "D:\\yuntu\\cmake-3.26.4-windows-x86_64\\bin;D:\\yuntu\\gcc-arm-none-eabi-10.3-2021.10-win32\\gcc-arm-none-eabi-10.3-2021.10\\bin;D:\\yuntu\\ninja-win;${env:PATH}"
+    },
+    "cmake.configureArgs": [
+        "-DCMAKE_TOOLCHAIN_FILE=${workspaceFolder}/cmake/gcc.cmake",
+        "-DARM_CPU=cortex-m33+nodsp",
+        "-DDEVICE_NAME=YTM32B1MC0",
+        "-DTOOLCHAIN=GCC"
+    ],
+    "cmake.buildDirectory": "${workspaceFolder}/build",
+    "cmake.buildToolArgs": [],
+    "cmake.sourceDirectory": "${workspaceFolder}",
+    "cmake.generator": "Ninja",
+    "cmake.configureOnOpen": false,
+    "cmake.defaultKit": "GCC ARM (YTM32)",
+    "cmake.ignoreKitEnv": true,
+    "cmake.showSystemKits": false,
+    "cmake.enableAutomaticKitScan": false,
+    "cmake.enabledOutputParsers": [
+        "cmake",
+        "gcc",
+        "gnuld",
+        "msvc",
+        "ghs",
+        "diab",
+        "iar"
+    ]
+}

@@ -1,0 +1,43 @@
+{
+    "env": {
+        "PROJ_DIR": "${workspaceFolder}"
+    },
+    "configurations": [
+        {
+            "name": "YTM32B1MC0",
+            "compilerPath": "D:/yuntu/gcc-arm-none-eabi-10.3-2021.10-win32/gcc-arm-none-eabi-10.3-2021.10/bin/arm-none-eabi-gcc.exe",
+            "intelliSenseMode": "gcc-x64",
+            "includePath": [
+                "${PROJ_DIR}/board",
+                "${PROJ_DIR}/platform/drivers/src/clock/YTM32B1Mx",
+                "${PROJ_DIR}/platform/drivers/src/pins",
+                "${PROJ_DIR}/platform/drivers/src/dma",
+                "${PROJ_DIR}/platform/drivers/src/uart",
+                "${PROJ_DIR}/platform/drivers/inc",
+                "${PROJ_DIR}/platform/devices/common",
+                "${PROJ_DIR}/platform/devices",
+                "${PROJ_DIR}/platform/devices/YTM32B1MC0/include",
+                "${PROJ_DIR}/platform/devices/YTM32B1MC0/startup",
+                "${PROJ_DIR}/CMSIS/Core/Include",
+                "${PROJ_DIR}/rtos/osif",
+                "${PROJ_DIR}/middleware/utility_flash_ecc_fault",
+                "${PROJ_DIR}/middleware/utility_print/printf"
+            ],
+            "defines": [
+                "YTM32B1MC0",
+                "CPU_YTM32B1MC0"
+            ],
+            "cStandard": "c11",
+            "cppStandard": "c++17",
+            "compileCommands": "${workspaceFolder}/build/compile_commands.json",
+            "browse": {
+                "path": [
+                    "${workspaceFolder}"
+                ],
+                "limitSymbolsToIncludedHeaders": true,
+                "databaseFilename": ""
+            },
+            "configurationProvider": "ms-vscode.cmake-tools"
+        }
+    ]
+}

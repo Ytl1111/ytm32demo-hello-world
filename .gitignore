@@ -1,0 +1,12 @@
+# 编译输出
+build/
+
+# 用户本地调试配置
+*.jdebug.user
+
+# VS Code 本地缓存（可选，.vscode 一般可以保留）
+# .vscode/
+
+# 系统文件
+Thumbs.db
+Desktop.ini
